@@ -1,0 +1,17 @@
+# node1 - 冷链物流节点配置示例
+
+[p2p]
+listen_ip = 0.0.0.0
+listen_port = 30301
+
+[rpc]
+listen_ip = 0.0.0.0
+listen_port = 8546
+
+[chain]
+chain_id = durian-trace-chain
+group_id = group0
+
+[log]
+enable = true
+level = info

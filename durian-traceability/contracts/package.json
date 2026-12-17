@@ -1,0 +1,17 @@
+{
+  "name": "durian-trace-contracts",
+  "version": "1.0.0",
+  "private": true,
+  "description": "榴莲溯源存证智能合约（FISCO BCOS 联盟链）",
+  "scripts": {
+    "compile": "node scripts/compile.js",
+    "deploy": "node scripts/deploy.js"
+  },
+  "dependencies": {
+    "solc": "^0.8.26",
+    "web3": "^1.10.0"
+  },
+  "devDependencies": {
+    "hardhat": "^2.22.19"
+  }
+}

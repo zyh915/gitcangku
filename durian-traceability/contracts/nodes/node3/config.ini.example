@@ -1,0 +1,17 @@
+# node3 - 海关节点配置示例
+
+[p2p]
+listen_ip = 0.0.0.0
+listen_port = 30303
+
+[rpc]
+listen_ip = 0.0.0.0
+listen_port = 8548
+
+[chain]
+chain_id = durian-trace-chain
+group_id = group0
+
+[log]
+enable = true
+level = info
